@@ -1,0 +1,52 @@
+[
+    {
+        "relURL" : "Osamah3/Adventure-Works-Data-Engineering-Project/blob/main/Data/AdventureWorks_Product_Categories.csv",
+        "sinkFolder" : "AdventureWorks_Product_Categories",
+        "fileName" : "AdventureWorks_Product_Categories.csv"
+    },
+    {
+        "relURL" : "Osamah3/Adventure-Works-Data-Engineering-Project/blob/main/Data/AdventureWorks_Calendar.csv",
+        "sinkFolder" : "AdventureWorks_Calendar",
+        "fileName" : "AdventureWorks_Calendar.csv"
+    },
+    {
+        "relURL" : "Osamah3/Adventure-Works-Data-Engineering-Project/blob/main/Data/AdventureWorks_Customers.csv",
+        "sinkFolder" : "AdventureWorks_Customers",
+        "fileName" : "AdventureWorks_Customers.csv"
+    },
+    {
+        "relURL" : "Osamah3/Adventure-Works-Data-Engineering-Project/blob/main/Data/AdventureWorks_Product_Subcategories.csv",
+        "sinkFolder" : "Product_Subcategories",
+        "fileName" : "AdventureWorks_Product_Subcategories.csv"
+    },
+    {
+        "relURL" : "Osamah3/Adventure-Works-Data-Engineering-Project/blob/main/Data/AdventureWorks_Products.csv",
+        "sinkFolder" : "AdventureWorks_Products",
+        "fileName" : "AdventureWorks_Products.csv"
+    },
+    {
+        "relURL" : "Osamah3/Adventure-Works-Data-Engineering-Project/blob/main/Data/AdventureWorks_Returns.csv",
+        "sinkFolder" : "AdventureWorks_Returns",
+        "fileName":"AdventureWorks_Returns.csv"
+    },
+    {
+        "relURL" : "Osamah3/Adventure-Works-Data-Engineering-Project/blob/main/Data/AdventureWorks_Sales_2015.csv",
+        "sinkFolder" : "AdventureWorks_Sales_2015",
+        "fileName" : "AdventureWorks_Sales_2015.csv"
+    },
+    {
+        "relURL" : "Osamah3/Adventure-Works-Data-Engineering-Project/blob/main/Data/AdventureWorks_Sales_2016.csv",
+        "sinkFolder" : "AdventureWorks_Sales_2016",
+        "fileName" : "AdventureWorks_Sales_2016.cvsv"
+    },
+    {
+        "relURL" : "Osamah3/Adventure-Works-Data-Engineering-Project/blob/main/Data/AdventureWorks_Sales_2017.csv",
+        "sinkFolder" : "AdventureWorks_Sales_2017",
+        "fileName" : "AdventureWorks_Sales_2017.csv"
+    },
+    {
+        "relURL" : "Osamah3/Adventure-Works-Data-Engineering-Project/blob/main/Data/AdventureWorks_Territories.csv",
+        "sinkFolder" : "AdventureWorks_Territories",
+        "fileName" : "AdventureWorks_Territories.csv"
+    }
+]
